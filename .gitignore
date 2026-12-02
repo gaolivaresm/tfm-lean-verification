@@ -1,0 +1,6 @@
+/.lake
+/build
+lake-packages
+spack_lean4.log
+lake_build.log
+lake_cache.log
